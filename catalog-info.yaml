@@ -3,6 +3,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: sops-check
+  namespace: bonial-oss
   description: |
     Tool that looks for SOPS files in a repository
     and makes sure that they are configured in the desired fashion
@@ -14,5 +15,5 @@ metadata:
     - sops
 spec:
   type: tool
-  owner: ops
+  owner: group:default/ops
   lifecycle: experimental
